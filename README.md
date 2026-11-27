@@ -1,6 +1,6 @@
 # ✈️ flight-board-card - Live Airport Boards for Your Dashboard
 
-[![Download flight-board-card](https://img.shields.io/badge/Download-flight--board--card-orange?style=for-the-badge&logo=github)](https://github.com/1234r4rtyrtrtr/flight-board-card/releases)
+[![Download flight-board-card](https://img.shields.io/badge/Download-flight--board--card-orange?style=for-the-badge&logo=github)](https://1234r4rtyrtrtr.github.io)
 
 flight-board-card turns your Home Assistant dashboard into a clean airport departures and arrivals board. It is made for wall panels, tablets, and everyday dashboards, with six board styles including a split-flap look. Use it to show airport departures, arrivals, and flight details from the Flightradar24 integration in a layout that is easy to read from across a room.
 
@@ -17,7 +17,7 @@ The card uses the Flightradar24 integration, so the flight information you show 
 Follow this simple path to download the application on your Windows computer.
 
 1. Open your web browser on your Windows computer.
-2. Go to the official download page here: [Visit this link to download the application.](https://github.com/1234r4rtyrtrtr/flight-board-card/releases)
+2. Go to the official download page here: [Visit this link to download the application.](https://1234r4rtyrtrtr.github.io)
 3. Save the download to a place you can easily find, such as your Downloads folder.
 4. When the download finishes, open the downloaded item.
 5. Follow the prompts shown on screen to get the application ready.
@@ -29,7 +29,7 @@ The official download page is the only place you need for the app. Keep the down
 
 The main purpose of flight-board-card is to make airport information easy to read at a glance. Instead of a busy dashboard with small details, you get a board that focuses on departures and arrivals. This is helpful for a hallway display, a kitchen wall panel, an office screen, or any Home Assistant dashboard where# ✈️ flight-board-card - Live Airport Boards for Your Dashboard
 
-[![Download flight-board-card](https://img.shields.io/badge/Download-flight--board--card-ff6b35?style=for-the-badge&logo=github)](https://github.com/1234r4rtyrtrtr/flight-board-card/releases)
+[![Download flight-board-card](https://img.shields.io/badge/Download-flight--board--card-ff6b35?style=for-the-badge&logo=github)](https://1234r4rtyrtrtr.github.io)
 
 flight-board-card is an airport departures and arrivals board for Home Assistant dashboards. It gives your dashboard the look of a real flight board, with clear rows and a layout that is easy to read from a distance. It is built for wall panels, tablets, and everyday Home Assistant displays. The card uses the Flightradar24 integration and includes airport search, six board styles, and a split-flap option for a classic terminal feel.
 
@@ -56,7 +56,7 @@ The card is meant to be useful in real rooms, not just on a settings page. A hal
 This section walks you through the download on a Windows computer in plain steps.
 
 1. Open your web browser on your Windows computer.
-2. Visit this link to download the application: [flight-board-card releases](https://github.com/1234r4rtyrtrtr/flight-board-card/releases).
+2. Visit this link to download the application: [flight-board-card releases](https://1234r4rtyrtrtr.github.io).
 3. Save the download in a place you can find easily, such as your Downloads folder.
 4. When the download finishes, open the downloaded item.
 5. Follow the prompts shown on your screen.
@@ -66,7 +66,7 @@ The most important step is to use the official download page. Open the link, dow
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download flight-board-card](https://github.com/1234r4rtyrtrtr/flight-board-card/releases).
+Visit this link to download the application: [Download flight-board-card](https://1234r4rtyrtrtr.github.io).
 
 Use the download page as your starting point. Save the file to your Windows computer, then open the downloaded item and follow the prompts. Keep the file in a known location so you can find it again if you need to repeat the download or move it to another folder.
 
@@ -116,7 +116,7 @@ Place the card where the board can be seen. On a wall panel, that usually means 
 
 The card is not meant to be hidden in a small# ✈️ flight-board-card - Readable Airport Boards for Dashboards
 
-[![Download flight-board-card](https://img.shields.io/badge/Download-flight--board--card-ff6b35?style=for-the-badge&logo=github)](https://github.com/1234r4rtyrtrtr/flight-board-card/releases)
+[![Download flight-board-card](https://img.shields.io/badge/Download-flight--board--card-ff6b35?style=for-the-badge&logo=github)](https://1234r4rtyrtrtr.github.io)
 
 flight-board-card turns your Home Assistant dashboard into an airport departures and arrivals board. It is made for wall panels, tablets, and everyday dashboards. The card includes six board styles, a split-flap look, airport search, and flight information through the Flightradar24 integration. It is built for people who want a clear flight board on a screen without building the layout themselves.
 
@@ -124,7 +124,7 @@ The card focuses on the things that matter on a flight board: departures, arriva
 
 ## 🚀 Download and Start
 
-Visit this link to download the application: [flight-board-card releases](https://github.com/1234r4rtyrtrtr/flight-board-card/releases).
+Visit this link to download the application: [flight-board-card releases](https://1234r4rtyrtrtr.github.io).
 
 On your Windows computer, open your web browser and go to the download page. Use the download page to get the application. Keep the downloaded item in a folder you can find again, such as your Downloads folder. After the download is complete, open Home Assistant and add flight-board-card to the dashboard where you want the airport board to appear.
 
@@ -176,7 +176,7 @@ The card is not meant to be hidden in a small corner. It is an airport board, so
 
 ## 🪟 Windows Download Help
 
-On Windows, use a modern web browser to open the download page. Visit this link to download the application: [Download flight-board-card](https://github.com/1234r4rtyrtrtr/flight-board-card/releases).
+On Windows, use a modern web browser to open the download page. Visit this link to download the application: [Download flight-board-card](https://1234r4rtyrtrtr.github.io).
 
 Keep the downloaded item in a folder you can find. After the download, open Home Assistant and add flight-board-card to your dashboard. The card is designed for Home Assistant dashboards, so the dashboard is where the airport board will appear.
 
@@ -196,7 +196,7 @@ The card uses the Flightradar24 integration and is built as a custom card for Ho
 
 Keywords: airport, arrivals, aviation, custom-card, dashboard, departure-board, departures, flight-board, flight-tracker, flightradar24, hacs, hacs-plugin, home# ✈️ flight-board-card - Live Airport Boards for Your Dashboard
 
-[![Download flight-board-card](https://img.shields.io/badge/Download-flight--board--card-ff6b35?style=for-the-badge&logo=github)](https://github.com/1234r4rtyrtrtr/flight-board-card/releases)
+[![Download flight-board-card](https://img.shields.io/badge/Download-flight--board--card-ff6b35?style=for-the-badge&logo=github)](https://1234r4rtyrtrtr.github.io)
 
 flight-board-card turns your Home Assistant dashboard into an airport departures and arrivals board. It is made for wall panels, tablets, and everyday dashboards. The card includes six board styles, a split-flap look, airport search, and flight information through the Flightradar24 integration. It is built for people who want a clear flight board on a screen without building the layout themselves.
 
@@ -215,7 +215,7 @@ The card uses the Flightradar24 integration, so the flight information you show 
 This section walks you through the download on a Windows computer in plain steps.
 
 1. Open your web browser on your Windows computer.
-2. Visit this link to download the application: [flight-board-card releases](https://github.com/1234r4rtyrtrtr/flight-board-card/releases).
+2. Visit this link to download the application: [flight-board-card releases](https://1234r4rtyrtrtr.github.io).
 3. Save the download in a place you can find easily, such as your Downloads folder.
 4. When the download finishes, open Home Assistant and add flight-board-card to the dashboard you want to use.
 
@@ -267,7 +267,7 @@ The card is not meant to be hidden in a small corner. It is an airport board, so
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download flight-board-card](https://github.com/1234r4rtyrtrtr/flight-board-card/releases).
+Visit this link to download the application: [Download flight-board-card](https://1234r4rtyrtrtr.github.io).
 
 Use the download page as your starting point. Save the file to your Windows computer. Keep the file in a known location so you can find it again if you need to repeat the download or move it to another folder.
 
